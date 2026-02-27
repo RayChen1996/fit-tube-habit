@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-bg text-white;
+}
+
+.card {
+  @apply rounded-2xl bg-card/95 border border-white/10 shadow-xl;
+}
